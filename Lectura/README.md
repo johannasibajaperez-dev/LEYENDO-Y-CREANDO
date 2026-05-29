@@ -1,0 +1,1 @@
+Esta sección reúne recursos, estrategias pedagógicas y materiales digitales orientados al fortalecimiento de la comprensión lectora, el pensamiento crítico y el gusto por la lectura. Incluye guías, actividades, proyectos y herramientas tecnológicas que favorecen experiencias de aprendizaje significativas en diversos contextos educativos.
